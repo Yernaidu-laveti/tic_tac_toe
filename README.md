@@ -21,4 +21,7 @@ Initially I will develope Computer VS User Mode.Later I will add Uer VS User mod
   | ____________________________________________|                                            
                                              
   
-  
+  I will use JFrame for overall UI.and also I will use Border Layut
+	Inside JFrame I will use JPanel and Panel contains 9 buttons.
+	
+	
